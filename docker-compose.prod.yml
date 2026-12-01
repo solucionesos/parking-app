@@ -1,0 +1,16 @@
+services:
+  parking-app:
+    build: .
+    container_name: parkingbot-app
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${APP_PORT:-3085}:3001"
+    environment:
+      - NODE_ENV=production
+      - PORT=3001
+      - ODOO_RPC_TIMEOUT_MS=25000
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"

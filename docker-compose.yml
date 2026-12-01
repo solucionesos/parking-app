@@ -1,0 +1,14 @@
+services:
+  parking-app:
+    build: .
+    container_name: parking-app
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-8085}:3001"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      - NODE_ENV=production
+      - PORT=3001
+      - ODOO_RPC_TIMEOUT_MS=25000
+      - REWRITE_LOCALHOST_TO=host.docker.internal

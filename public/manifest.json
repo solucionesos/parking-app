@@ -1,0 +1,19 @@
+{
+  "name": "Parqueadero",
+  "short_name": "Parking",
+  "description": "Aplicación PWA Chatbot para gestión de parqueaderos conectada a Odoo 18",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0B0B0C",
+  "theme_color": "#FF9016",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
